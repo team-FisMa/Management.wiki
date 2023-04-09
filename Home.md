@@ -1,4 +1,4 @@
-# FisMa Management Tips
+# FisMa Management Wiki
 FisMa運営での知見を溜める場
 
 ***
