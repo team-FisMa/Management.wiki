@@ -1,6 +1,8 @@
 # FisMa Management Wiki
 FisMa運営での知見を溜める場
 
+## 規則
+
 ## プロジェクト運営
 - ミーティング
 - タスク管理
