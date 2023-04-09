@@ -1,5 +1,5 @@
-# FisMa Management Wiki
-FisMa運営での知見を溜める場
+# FisMa Wiki
+FisMaの情報共有の場
 
 ## 規則
 
